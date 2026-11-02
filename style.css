@@ -1,0 +1,9 @@
+body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; line-height: 1.8; color: #E9E3D3; background: #121419; }
+h1 { font-size: 22px; }
+h2 { font-size: 17px; margin-top: 32px; border-left: 4px solid #C0463E; padding-left: 10px; }
+h3 { font-size: 15px; margin-top: 22px; color: #D2A54E; }
+p, li { font-size: 14px; }
+.updated { color: #A8A190; font-size: 13px; }
+.lang { font-size: 13px; }
+a { color: #D2A54E; }
+hr { border: none; border-top: 1px dashed #2E333D; margin: 40px 0; }
